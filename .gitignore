@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+.env.*
+!.env.example
+*.wav
+*.mp3
+*.webm
+*.sqlite*
+recordings/
+exports/
+voice_profiles/
+.DS_Store
